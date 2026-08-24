@@ -1,0 +1,711 @@
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+* {
+  margin: 0;padding: 0;box-sizing: border-box;
+}
+
+html,body,#root {
+  width: 100%;min-height: 100%;
+}
+
+body {
+  margin: 0;background: #ffffff;font-family: Arial, Helvetica, sans-serif;color: #111111;
+}
+
+button,input {
+  font-family: inherit;
+}
+
+
+/* =========================================================
+   AUTH COMMON LAYOUT
+========================================================= */
+
+.auth-page {
+  width: 100%;min-height: 100vh;display: flex;background: #ffffff;
+}
+
+
+/* =========================================================
+   LEFT IMAGE
+========================================================= */
+
+.auth-left {
+  position: relative;width: 50%;min-height: 100vh;display: flex;align-items: flex-end;justify-content: center; overflow: hidden;background-image: url("/src/assets/images/login_img.png");background-size: cover;background-position: center;background-repeat: no-repeat;
+}
+
+
+/* Image overlay */
+
+.auth-overlay {
+  position: absolute;top: 0;right: 0;bottom: 0;left: 0;background: rgba(20, 70, 82, 0.25);z-index: 1;
+}
+
+
+/* =========================================================
+   LEFT BOTTOM TEXT
+========================================================= */
+
+.hero-content {
+  position: relative;z-index: 2;width: 100%;margin-bottom: 68px;text-align: center;color: #ffffff;
+}
+
+.hero-content h2 {
+  margin-bottom: 5px;font-size: 16px;line-height: 100%;font-weight: 500;
+}
+
+.hero-content p {
+  font-size: 14px;line-height: 100%;font-weight: 500;
+}
+
+
+/* =========================================================
+   RIGHT SECTION
+========================================================= */
+
+.auth-right {
+  width: 50%;min-height: 100vh;display: flex;align-items: center;justify-content: center;padding: 24px;background: #ffffff;
+}
+
+
+/* =========================================================
+   LOGIN CARD
+========================================================= */
+
+.login-card {
+  width: 488px;
+  min-height: 560px;
+
+  padding: 25px 18px 18px;
+
+  background: #ffffff;
+
+  border: 1px solid #a8a8a8;
+  border-radius: 8px;
+
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================================================
+   FORGOT PASSWORD CARD
+========================================================= */
+
+.forgot-card {
+  width: 488px;
+  min-height: 560px;
+
+  padding: 62px 16px 45px;
+  margin-top: 6px;
+
+  background: #ffffff;
+
+  border: 1px solid #8f8f8f;
+  border-radius: 7px;
+
+  box-shadow:
+    0 2px 5px rgba(0, 0, 0, 0.25);
+}
+
+
+/* =========================================================
+   COMPANY NAME
+========================================================= */
+
+.company-name {
+  margin-bottom: 30px;
+
+  text-align: center;
+
+  color: #2d2d36;
+
+  font-size: 48px;
+  line-height: 42px;
+
+  font-weight: 800;
+  line-height: 100%;
+
+  letter-spacing: -1px;
+}
+#fcompany{
+  margin-top: 30px;
+}
+
+
+/* =========================================================
+   LOGIN TITLE
+========================================================= */
+
+.login-title {
+  margin-bottom: 25px;
+
+  text-align: center;
+
+  color: #2948b8;
+
+  font-size: 48px;
+  line-height: 100%;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   PORTAL TITLE
+========================================================= */
+
+.portal-title {
+  margin-bottom: 22px;
+
+  text-align: center;
+
+  color: #111111;
+
+  font-size: 24px;
+  line-height: 100%;
+
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   LOGIN DESCRIPTION
+========================================================= */
+
+.login-description {
+  margin-bottom: 20px;
+
+  text-align: center;
+
+  color: #111111;
+
+  font-size: 16px;
+  line-height: 100%;
+
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   FORGOT TITLE
+========================================================= */
+
+.forgot-title {
+  margin-bottom: 20px;
+
+  text-align: center;
+
+  color: #2948b8;
+
+  font-size: 32px;
+  line-height: 44px;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   FORGOT DESCRIPTION
+========================================================= */
+
+.forgot-description {
+  margin-bottom: 20px;
+
+  text-align: center;
+
+  color: #111111;
+
+  font-size: 24px;
+  line-height: 22px;
+
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.form-group {
+  width: 100%;
+
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: #171717;
+
+  font-size: 16px;
+  line-height: 100%;
+
+  font-weight: 400;
+}
+
+.form-group input {
+  width: 100%;
+  height: 35px;
+
+  padding: 0 11px;
+
+  border: 1px solid #d4d4d4;
+  border-radius: 6px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #333333;
+  line-height: 100%;
+
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.form-group input::placeholder {
+  color: #999999;
+}
+
+.form-group input:focus {
+  border-color: #2948b8;
+}
+
+
+/* =========================================================
+   PASSWORD
+========================================================= */
+
+.password-box {
+  position: relative;
+
+  width: 100%;
+}
+
+.password-box input {
+  padding-right: 40px;
+}
+
+.password-toggle {
+  position: absolute;
+
+  top: 50%;
+  right: 10px;
+
+  transform: translateY(-50%);
+
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  color: #666666;
+
+  font-size: 15px;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   LOGIN OPTIONS
+========================================================= */
+
+.login-options {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-top: 1px;
+  margin-bottom: 18px;
+}
+
+
+/* Remember me */
+
+.remember-me {
+  display: flex;align-items: center;gap: 7px;color: #111111;font-size: 16px;cursor: pointer; font-weight: 400;line-height: 100%;
+}
+
+.remember-me input {
+  width: 16px;height: 16px;cursor: pointer;accent-color: #2948b8;
+}
+
+
+/* Forgot link */
+
+.forgot-link {
+  color: #173eb5;font-size: 16px;text-decoration: none; font-weight: 500;line-height: 100%;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   LOGIN BUTTON
+========================================================= */
+
+.login-button,.otp-button {
+  width: 100%;height: 35px;border: none;border-radius: 5px;background: #2948b8;color: #ffffff;font-size: 16px;font-weight: 500;cursor: pointer;transition: background 0.2s ease;font-weight: 500;line-height: 100%;
+}
+
+.login-button:hover,.otp-button:hover {
+  background: #203c9f;
+}
+
+
+/* =========================================================
+   BACK TO LOGIN
+========================================================= */
+
+.back-login {
+  margin-bottom: 16px;text-align: center;color: #777777;font-size: 16px;line-height: 16px;font-weight: 500;
+}
+
+.back-login a {
+  color: #2948b8;text-decoration: none;font-weight: 500;
+}
+
+.back-login a:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   OTP TITLE / DESCRIPTION
+========================================================= */
+
+.otp-title {
+  margin-bottom: 20px;
+
+  text-align: center;
+
+  color: #2948b8;
+
+  font-size: 32px;
+  line-height: 44px;
+
+  font-weight: 800;
+}
+
+.otp-description {
+  margin-bottom: 24px;
+
+  text-align: center;
+
+  color: #777777;
+
+  font-size: 15px;
+  line-height: 22px;
+
+  font-weight: 400;
+
+  word-break: break-word;
+}
+
+
+/* =========================================================
+   OTP BOXES
+========================================================= */
+
+.otp-boxes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+
+  margin-bottom: 18px;
+}
+
+.otp-box {
+  width: 52px;
+  height: 52px;
+
+  border: 1px solid #d4d4d4;
+  border-radius: 6px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #333333;
+  text-align: center;
+
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.otp-box:focus {
+  border-color: #2948b8;
+}
+
+
+/* =========================================================
+   RESEND CODE / TIMER
+========================================================= */
+
+.resend-text {
+  margin-bottom: 6px;
+
+  text-align: center;
+
+  color: #777777;
+
+  font-size: 14px;
+  line-height: 100%;
+
+  font-weight: 500;
+}
+
+.resend-link {
+  border: none;
+  background: transparent;
+
+  color: #173eb5;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+}
+
+.resend-link:hover:not(:disabled) {
+  text-decoration: underline;
+}
+
+.resend-link:disabled {
+  color: #a8a8a8;
+  cursor: not-allowed;
+}
+
+.otp-timer {
+  margin-bottom: 16px;
+
+  text-align: center;
+
+  color: #777777;
+
+  font-size: 13px;
+  line-height: 100%;
+
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   RESET PASSWORD TITLE / DESCRIPTION
+========================================================= */
+
+.reset-title {
+  margin-bottom: 12px;
+
+  text-align: center;
+
+  color: #2948b8;
+
+  font-size: 32px;
+  line-height: 44px;
+
+  font-weight: 800;
+}
+
+.reset-description {
+  margin-bottom: 24px;
+
+  text-align: center;
+
+  color: #111111;
+
+  font-size: 15px;
+  line-height: 20px;
+
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   FORM ERROR
+========================================================= */
+
+.form-error {
+  margin-top: -6px;
+  margin-bottom: 16px;
+
+  text-align: center;
+
+  color: #d92d20;
+
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   SUCCESS CARD
+========================================================= */
+
+.success-card {
+  width: 488px;
+  height: 450px;
+
+  padding: 32px 24px 24px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: #ffffff;
+
+  border: 1px solid #a8a8a8;
+  border-radius: 8px;
+
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.success-icon {
+  width: 56px;
+  height: 56px;
+
+  margin-bottom: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #2948b8;
+}
+
+.success-title {
+  width: 100%;
+
+  margin-bottom: 26px;
+
+  text-align: center;
+
+  color: #111111;
+
+  font-size: 24px;
+  line-height: 30px;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media screen and (max-width: 900px) {
+
+  .auth-page {
+    flex-direction: column;
+  }
+
+  .auth-left {
+    width: 100%;min-height: 380px;height: 45vh;
+  }
+
+  .auth-right {
+    width: 100%;min-height: 55vh;padding: 40px 20px;
+  }
+
+  .login-card,.forgot-card,.success-card {
+    max-width: 100%;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media screen and (max-width: 600px) {
+
+  .auth-left {
+    min-height: 280px;height: 35vh;background-position: center;
+  }
+  .hero-content {
+    margin-bottom: 35px;
+  }
+  .hero-content h2 {
+    font-size: 14px;
+  }
+  .hero-content p {
+    font-size: 10px;
+  }
+  .auth-right {
+    min-height: 65vh;padding: 25px 15px;
+  }
+  .login-card,.forgot-card,.success-card {
+    width: 100%;min-height: auto;padding: 35px 18px;
+  }
+  .company-name {
+    margin-bottom: 25px;font-size: 28px;line-height: 35px;
+  }
+  .login-title {
+    font-size: 30px;
+  }
+  .forgot-title,.otp-title,.reset-title {
+    font-size: 28px;line-height: 38px;
+  }
+  .portal-title {
+    font-size: 14px;
+  }
+  .login-description {
+    font-size: 11px;
+  }
+  .forgot-description {
+    font-size: 13px;
+  }
+  .otp-description,.reset-description {
+    font-size: 13px;line-height: 18px;
+  }
+  .otp-boxes {
+    gap: 10px;
+  }
+  .otp-box {
+    width: 44px;height: 44px;font-size: 18px;
+  }
+  .success-title {
+    font-size: 20px;line-height: 26px;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media screen and (max-width: 400px) {
+
+  .auth-left {
+    min-height: 230px;
+  }
+  .auth-right {
+    padding: 20px 12px;
+  }
+  .login-card,.forgot-card {
+    padding: 30px 15px;
+  }
+  .company-name {
+    font-size: 25px;
+  }
+  .login-title,.forgot-title {
+    font-size: 26px;
+  }
+
+}
